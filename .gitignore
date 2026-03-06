@@ -1,0 +1,7 @@
+.build/
+Feature Viewer.app/
+.swiftpm/
+*.xcuserdata
+xcuserdata/
+DerivedData/
+.DS_Store
